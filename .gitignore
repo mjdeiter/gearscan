@@ -1,0 +1,8 @@
+# Runtime-generated config/data (written to MQ's configDir at runtime, not the repo,
+# but ignored here in case of local in-place testing)
+gearscan_ignore.lua
+gearscan_terms.lua
+gearscan_reports/
+
+Thumbs.db
+.DS_Store
